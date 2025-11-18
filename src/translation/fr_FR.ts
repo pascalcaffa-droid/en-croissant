@@ -1,3 +1,18 @@
+/**
+ * French Translation – en-croissant
+ * 
+ * Contribution collaborative
+ * 
+ * Authors:
+ *   - Pascal Caffa (pascalcaffa-droid)
+ *   - ChatGPT (assistant technique)
+ * 
+ * Licence : MIT (inheritée du projet originel)
+ * 
+ * Cette traduction FR est fournie dans le cadre d’une contribution 
+ * open-source au projet en-croissant, dans le respect du code existant.
+ */
+
 export const fr_FR = {
   translation: {
     "Common.On": "On",
@@ -101,7 +116,7 @@ export const fr_FR = {
     "TimeControl.Correspondence": "Correspondance",
 
     "Menu.File": "Fichier",
-    "Menu.File.NewTab": "Nouvel Onglet",
+    "Menu.File.NewTab": "Nouvel onglet",
     "Menu.File.OpenFile": "Ouvrir...",
     "Menu.File.Exit": "Quitter",
     "Menu.View": "Vue",
@@ -109,7 +124,7 @@ export const fr_FR = {
     "Menu.Help": "Aide",
     "Menu.Help.Documentation": "Documentation",
     "Menu.Help.ClearSavedData": "Supprimer les données sauvegardées",
-    "Menu.Help.OpenLogs": "Ouvrir les Logs",
+    "Menu.Help.OpenLogs": "Ouvrir les logs",
     "Menu.Help.CheckUpdate": "Vérifier les mises à jour",
     "Menu.Help.About": "À propos",
 
@@ -165,7 +180,8 @@ export const fr_FR = {
     "Board.Practice.ShowLogs": "Afficher les logs",
     "Board.Practice.PracticedAll1": "Vous avez vu toutes les positions.",
     "Board.Practice.PracticedAll2": "La prochaine analyse est prête",
-    "Board.Practice.CorrectMoveWas": "Le coup correct était : {{move}}",
+    "Board.Practice.CorrectMoveWas": "Le coup correct était : {{move}}",
+
     "Board.Analysis.Engines": "Moteurs",
     "Board.Analysis.Report": "Rapports",
     "Board.Analysis.Logs": "Logs",
@@ -186,12 +202,13 @@ export const fr_FR = {
       "Analyse la partie en commençant par le dernier coup.",
     "Board.Analysis.AnnotateNovelties": "Annoter les nouveautés",
     "Board.Analysis.AnnotateNovelties.Desc":
-      "Ajoute un commentaire au premier coup qui n'est pas dans la base de données de référence.",
+      "Ajoute un commentaire au premier coup non présent dans la base de référence.",
     "Board.Analysis.Analyze": "Analyser",
     "Board.Analysis.Advantage": "Avantage",
     "Board.Analysis.Accuracy": "Précision",
+
     "Board.Database.Local": "Local",
-    "Board.Database.LichessAll": "Lichess Entier",
+    "Board.Database.LichessAll": "Lichess entier",
     "Board.Database.LichessMaster": "Lichess Maîtres",
     "Board.Database.Matches": "{{matches}} correspondance",
     "Board.Database.Stats": "Statistiques",
@@ -205,6 +222,7 @@ export const fr_FR = {
       "en premier puis sélectionnez-la comme référence.",
     "Board.Database.TimeControl": "Contrôle du temps",
     "Board.Database.AverageRating": "Classement moyen",
+
     "Board.Annotate.WriteHere": "Écrire ici...",
 
     "Engines.Title": "Vos moteurs",
@@ -216,6 +234,7 @@ export const fr_FR = {
     "Engines.Settings.SizeOfHash": "Taille du Hash",
     "Engines.Settings.EditJSON": "Editer JSON",
     "Engines.Settings.Reset": "Remise à zéro",
+
     "Engines.Add.Title": "Ajouter un moteur",
     "Engines.Add.Cloud": "Nuage",
     "Engines.Add.ErrorFetch":
@@ -228,8 +247,10 @@ export const fr_FR = {
     "Engines.Add.ImageFile": "Fichier image",
     "Engines.Add.ImageFile.Desc":
       "Cliquez pour sélectionner une image (taille: 60x60px recommandée)",
+
     "Engines.Remove.Title": "Supprimer le moteur",
-    "Engines.Remove.Message": "Êtes-vous sûr de vouloir supprimer le moteur ?",
+    "Engines.Remove.Message":
+      "Êtes-vous sûr de vouloir supprimer le moteur ?",
 
     "Databases.Title": "Vos bases de données",
     "Databases.Card.Games": "Parties",
@@ -242,41 +263,43 @@ export const fr_FR = {
     "Databases.Add.ClickToSelectPGN":
       "Cliquez pour sélectionner un fichier PGN",
     "Databases.Add.Convert": "Convertir",
+
     "Databases.Settings.ReferenceDatabase": "Base de données de référence",
     "Databases.Settings.Indexed": "Indexée",
     "Databases.Settings.Indexed.Desc":
-      "Les index sont utilisés pour accélérer les recherches. Cependant ils utilisent un peu plus de place de stockage.",
+      "Les index accélèrent les recherches mais consomment un peu plus de stockage.",
     "Databases.Settings.Events": "Évènements",
     "Databases.Settings.Explore": "Explorer",
     "Databases.Settings.AdvancedTools": "Outils avancés",
     "Databases.Settings.MergePlayers": "Fusionner les joueurs",
     "Databases.Settings.MergePlayers.Desc":
-      "Remplacer toutes les occurences du premier joueur avec le deuxième joueur dans la base de données.",
+      "Remplace toutes les occurrences du premier joueur par le second.",
     "Databases.Settings.Merge": "Fusionner",
     "Databases.Settings.BatchDelete": "Suppression en lot",
     "Databases.Settings.BatchDelete.Desc":
-      "Ces actions vont supprimer les parties de la base de données de manière irréversible. Utilisez-les avec prudence.",
+      "Ces actions suppriment les parties de manière irréversible. Prudence.",
     "Databases.Settings.RemoveDup": "Supprimer les doublons",
     "Databases.Settings.RemoveEmpty": "Supprimer les parties vides",
     "Databases.Settings.Actions": "Actions",
     "Databases.Settings.AddGames": "Ajouter des parties",
     "Databases.Settings.ExportPGN": "Exporter en PGN",
+
     "Databases.Delete.Title": "Supprimer la base de données",
     "Databases.Delete.Message":
-      "Êtes-vous sûr de vouloir supprimer cette base de données ?",
+      "Êtes-vous sûr de vouloir supprimer cette base de données ?",
 
     "Errors.EmptyBoard": "Échiquier vide",
-    "Errors.InvalidKings": "Nombre de Rois invalide",
+    "Errors.InvalidKings": "Nombre de rois invalide",
     "Errors.OppositeCheck": "Échec opposé",
     "Errors.PawnsOnBackrank": "Pions en dernière rangée",
     "Errors.InvalidBoard": "Échiquier invalide",
-    "Errors.InvalidCastlingRights": "Droits de roque invalide",
+    "Errors.InvalidCastlingRights": "Droits de roque invalides",
     "Errors.InvalidEpSquare": "Case en passant invalide",
     "Errors.InvalidFen": "FEN invalide",
-    "Errors.InvalidFullmoves": "Nombre de coup complet invalide",
-    "Errors.InvalidHalfmoves": "Nombre de demi-coup invalide",
-    "Errors.InvalidPockets": "Invalid pockets",
-    "Errors.InvalidRemainingChecks": "Échecs restant invalide",
+    "Errors.InvalidFullmoves": "Nombre de coups complets invalide",
+    "Errors.InvalidHalfmoves": "Nombre de demi-coups invalide",
+    "Errors.InvalidPockets": "Pockets invalides",
+    "Errors.InvalidRemainingChecks": "Échecs restants invalides",
     "Errors.InvalidTurn": "Trait invalide",
     "Errors.Unknown": "Erreur inconnue",
 
@@ -296,7 +319,8 @@ export const fr_FR = {
     "Files.FileType.Other": "Autre",
     "Files.FileType.Folder": "Dossier",
     "Files.Delete.Title": "Supprimer fichier",
-    "Files.Delete.Message": "Êtes-vous sûr de vouloir supprimer {{fileName}} ?",
+    "Files.Delete.Message":
+      "Êtes-vous sûr de vouloir supprimer {{fileName}} ?",
     "Files.EditMetadata": "Éditer Metadata",
     "Files.Edit.Title": "Éditer fichier",
     "Files.Create.Title": "Créer fichier",
@@ -325,79 +349,88 @@ export const fr_FR = {
     "Settings.Arrows": "Flèches",
     "Settings.Arrows.Desc": "Affiche une flèche pour les meilleurs coups",
     "Settings.SnapArrows": "Flèches magnétiques",
-    "Settings.SnapArrows.Desc": "Les flèches s'arrêtent sur les coups valides",
+    "Settings.SnapArrows.Desc":
+      "Les flèches s'arrêtent sur les coups valides",
     "Settings.ConsecutiveArrows": "Flèches successives",
     "Settings.ConsecutiveArrows.Desc":
-      "Affiche plusieurs flèches pour la meilleur ligne, si cela implique de déplacer la même pièce plusieurs fois",
+      "Affiche plusieurs flèches pour la meilleure ligne",
     "Settings.EraseDrawablesOnClick": "Effacer les indications au clic",
     "Settings.EraseDrawablesOnClick.Desc":
-      "Efface toutes les indications de l'échiquier en cliquant avec la souris",
+      "Efface toutes les indications en cliquant sur l'échiquier",
     "Settings.AutoPromition": "Promotion automatique",
     "Settings.AutoPromition.Desc":
-      "Promotion en Reine automatique lorsqu'un pion est éligible",
+      "Promotion en dame automatique si un pion est éligible",
     "Settings.Coordinates": "Coordonnées",
-    "Settings.Coordinates.Desc": "Affiche les coordonnées sur l'échiquier",
+    "Settings.Coordinates.Desc":
+      "Affiche les coordonnées sur l'échiquier",
     "Settings.AutoSave": "Sauvegarde automatique",
     "Settings.AutoSave.Desc":
-      "Sauvegarde la partie automatiquement après chaque coup",
+      "Sauvegarde la partie après chaque coup",
     "Settings.PreviewBoard": "Aperçu de l'échiquier",
     "Settings.PreviewBoard.Desc":
-      "Affiche un aperçu de l'échiquier lors du survol d'une variante analysée par le moteur",
+      "Affiche un aperçu de l'échiquier lors du survol d'une variante",
     "Settings.ScrollThroughMoves": "Défiler les coups",
     "Settings.ScrollThroughMoves.Desc":
-      "Active ou désactive le défilement des coups sur l'échiquier",
+      "Active le défilement des coups",
     "Settings.Inputs.Desc": "Personnalisation des touches",
     "Settings.Inputs.TextInput": "Saisie des coups au clavier",
     "Settings.Inputs.TextInput.Desc":
-      "Permets la saisie des coups au format texte",
+      "Permet de saisir les coups au format texte",
     "Settings.Inputs.SpellCheck": "Vérification orthographique",
     "Settings.Inputs.SpellCheck.Desc":
-      "Active ou désactive la vérification orthographique des champs de saisie",
+      "Active la vérification orthographique",
     "Settings.OpeningReport.Desc":
-      "Personnalisation des paramètres du rapport d'ouverture",
-    "Settings.OpeningReport.PercentCoverage": "Pourcentage de couverture",
+      "Paramètres du rapport d'ouverture",
+    "Settings.OpeningReport.PercentCoverage":
+      "Pourcentage de couverture",
     "Settings.OpeningReport.PercentCoverage.Desc":
-      "Pourcentage des coups couverts dans chaque position",
+      "Pourcentage de coups considérés par position",
     "Settings.OpeningReport.MinGames": "Parties minimum",
     "Settings.OpeningReport.MinGames.Desc":
-      "Numbre minimum de parties à considérer pour chaque position",
+      "Nombre minimum de parties utilisées",
     "Settings.Anarchy.Desc": "Options fun",
     "Settings.Anarchy.ForcedEnCroissant": "En Croissant forcé",
     "Settings.Anarchy.ForcedEnCroissant.Desc":
-      "Vous oblige à jouer En Croissant, si c'est un coup candidat.",
+      "Force le coup En Croissant s'il est candidat.",
     "Settings.Appearance.Desc":
-      "Personnalisation de l'interface de l'application",
+      "Personnalisation de l'interface",
     "Settings.Appearance.Theme": "Thème",
-    "Settings.Appearance.Theme.Desc": "Thème de couleurs principal",
+    "Settings.Appearance.Theme.Desc":
+      "Thème de couleurs principal",
     "Settings.Appearance.Theme.Light": "Clair",
     "Settings.Appearance.Theme.Dark": "Sombre",
     "Settings.Appearance.TitleBar": "Barre de titre",
     "Settings.Appearance.TitleBar.Desc":
-      "Choisissez entre une barre native ou personnalisée",
+      "Barre de titre native ou personnalisée",
     "Settings.Appearance.Language": "Langue",
-    "Settings.Appearance.Language.Desc": "Langue utilisée dans l'application",
+    "Settings.Appearance.Language.Desc":
+      "Langue de l'application",
     "Settings.Appearance.TitleBar.Native": "Native",
     "Settings.Appearance.TitleBar.Custom": "Personnalisée",
-    "Settings.Appearance.FontSize": "Taille de la police",
-    "Settings.Appearance.FontSize.Desc": "Taille de la police principale",
+    "Settings.Appearance.FontSize": "Taille de police",
+    "Settings.Appearance.FontSize.Desc":
+      "Taille de la police principale",
     "Settings.Appearance.PieceSet": "Jeu de pièces",
-    "Settings.Appearance.PieceSet.Desc": "Pièces utilisées sur l'échiquier",
-    "Settings.Appearance.BoardImage": "Image de l'échiquier",
+    "Settings.Appearance.PieceSet.Desc":
+      "Jeu de pièces utilisé",
+    "Settings.Appearance.BoardImage": "Image d'échiquier",
     "Settings.Appearance.BoardImage.Desc":
-      "Image utilisée en fond de l'échiquier",
+      "Image utilisée en fond",
     "Settings.Appearance.AccentColor": "Couleur de surbrillance",
     "Settings.Appearance.AccentColor.Desc":
-      "Couleur principale de surbrillance de l'application",
-    "Settings.Sound.Desc": "Personnalisation des paramètres de son",
+      "Couleur principale de l'application",
+    "Settings.Sound.Desc": "Paramètres du son",
     "Settings.Sound.Volume": "Volume",
-    "Settings.Sound.Volume.Desc": "Volume principal",
+    "Settings.Sound.Volume.Desc":
+      "Volume principal",
     "Settings.Sound.Collection": "Collection de sons",
-    "Settings.Sound.Collection.Desc": "Collection de sons utilisés",
+    "Settings.Sound.Collection.Desc":
+      "Collection de sons utilisés",
     "Settings.Directories.Desc":
-      "Personnalisation des dossiers utilisés par l'application",
-    "Settings.Directories.Files": "Dossier des fichiers de l'application",
+      "Personnalisation des dossiers",
+    "Settings.Directories.Files": "Dossier des fichiers",
     "Settings.Directories.Files.Desc":
-      "C'est ici que vos fichiers de parties seront sauvegardés",
+      "Lieu où sont sauvegardées vos parties",
 
     "PgnInput.Comments": "Commentaires",
     "PgnInput.Glyphs": "Glyphes",
